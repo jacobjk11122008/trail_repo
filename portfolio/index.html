@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaelen Voss — Principal Systems Architect & Creative Technologist</title>
+  <meta name="description" content="Portfolio of Kaelen Voss — Principal Systems Architect & Creative Technologist crafting resilient distributed systems and dark-futuristic digital experiences." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cinematic Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <div class="preloader-monogram">KV</div>
+      <div class="preloader-status">INITIALIZING_SYSTEMS // 0xCF</div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Animated Background Canvas & Ambient Glows -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow glow-top-left" aria-hidden="true"></div>
+  <div class="ambient-glow glow-center-right" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom-left" aria-hidden="true"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Kaelen Voss Home">
+        <span class="brand-mark">KV</span>
+        <span class="brand-text">KAELEN<span class="accent-dot">.</span>VOSS</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#timeline" class="mobile-link">Timeline</a>
+      <a href="#contact" class="mobile-link mobile-cta">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-up">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>AVAILABLE FOR SELECT ARCHITECTURE &amp; ADVISORY</span>
+          </div>
+
+          <h1 class="hero-title">
+            Architecting <span class="text-gradient">Sovereign</span><br />
+            Digital Systems.
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Kaelen Voss</strong> — a Principal Systems Architect &amp; Creative Technologist based in Zurich. I engineer zero-trust distributed infrastructure and dark, GPU-accelerated interfaces built to endure.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Selected Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>Initiate Contact</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">09+</span>
+              <span class="metric-label">Years Engineering</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">42</span>
+              <span class="metric-label">Systems Shipped</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">99.99%</span>
+              <span class="metric-label">Production Uptime</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-fade">
+          <div class="portrait-frame glass-card">
+            <div class="portrait-glow"></div>
+            <div class="portrait-corner corner-tl"></div>
+            <div class="portrait-corner corner-tr"></div>
+            <div class="portrait-corner corner-bl"></div>
+            <div class="portrait-corner corner-br"></div>
+            <img
+              src="assets/profile.svg"
+              alt="Portrait of Kaelen Voss, Principal Systems Architect"
+              class="portrait-img"
+              loading="eager"
+            />
+            <div class="portrait-hud">
+              <div class="hud-row">
+                <span class="hud-label">ID //</span>
+                <span class="hud-value">K.VOSS-01</span>
+              </div>
+              <div class="hud-row">
+                <span class="hud-label">LOC //</span>
+                <span class="hud-value">ZURICH · CH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">01 // IDENTITY</span>
+          <h2 class="section-title">Precision Under <span class="text-gradient">Pressure</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative glass-card reveal-up">
+            <p class="lead-text">
+              Before founding my independent practice, I spent nearly a decade designing sub-millisecond execution engines and fault-tolerant cryptographic networks across Zurich and Berlin.
+            </p>
+            <p>
+              My work lives at the intersection of <strong>hardcore systems engineering</strong> and <strong>visceral visual craft</strong>. Whether I'm writing eBPF kernel probes in Rust or choreographing custom WebGPU shaders, I obsess over eliminating latency, hardening attack surfaces, and shaping interfaces that feel alive.
+            </p>
+            <p>
+              When not dissecting distributed consensus protocols, I compose generative dark-ambient audio synthesizers and mentor early-stage deep-tech founders on architectural resilience.
+            </p>
+
+            <div class="about-meta">
+              <div class="meta-chip">
+                <span class="meta-k">FOCUS</span>
+                <span class="meta-v">Distributed Systems &amp; WebGPU</span>
+              </div>
+              <div class="meta-chip">
+                <span class="meta-k">CLEARANCE</span>
+                <span class="meta-v">Zero-Trust Architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar-card glass-card reveal-up" style="--delay: 0.08s">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3>Sovereign Architecture</h3>
+              <p>Multi-region, zero-trust infrastructure engineered to survive Byzantine faults and extreme traffic spikes.</p>
+            </div>
+
+            <div class="pillar-card glass-card reveal-up" style="--delay: 0.16s">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Cryptographic Rigor</h3>
+              <p>Hardware-backed key orchestration, post-quantum primitives, and verifiable audit trails by default.</p>
+            </div>
+
+            <div class="pillar-card glass-card reveal-up" style="--delay: 0.24s">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <h3>Cinematic Performance</h3>
+              <p>60fps GPU-accelerated telemetry dashboards and tactile UI systems with zero wasted render cycles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">02 // ARSENAL</span>
+          <h2 class="section-title">Technical <span class="text-gradient">Capabilities</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Column 1 -->
+          <div class="skill-panel glass-card reveal-up">
+            <div class="skill-panel-header">
+              <span class="panel-code">SYS.01</span>
+              <h3>Systems &amp; Backend</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-item" data-progress="96">
+                <div class="skill-info">
+                  <span>Rust &amp; eBPF</span>
+                  <span class="skill-pct">96%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="92">
+                <div class="skill-info">
+                  <span>Go &amp; gRPC Mesh</span>
+                  <span class="skill-pct">92%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="88">
+                <div class="skill-info">
+                  <span>C++20 Low-Latency</span>
+                  <span class="skill-pct">88%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="90">
+                <div class="skill-info">
+                  <span>Distributed Consensus (Raft)</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="skill-panel glass-card reveal-up" style="--delay: 0.1s">
+            <div class="skill-panel-header">
+              <span class="panel-code">GFX.02</span>
+              <h3>Frontend &amp; Creative Tech</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-item" data-progress="95">
+                <div class="skill-info">
+                  <span>TypeScript &amp; React / Next</span>
+                  <span class="skill-pct">95%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="91">
+                <div class="skill-info">
+                  <span>WebGPU / WebGL2 &amp; GLSL</span>
+                  <span class="skill-pct">91%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="89">
+                <div class="skill-info">
+                  <span>Three.js &amp; Motion Systems</span>
+                  <span class="skill-pct">89%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="93">
+                <div class="skill-info">
+                  <span>Design Systems &amp; CSS3</span>
+                  <span class="skill-pct">93%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="skill-panel glass-card reveal-up" style="--delay: 0.2s">
+            <div class="skill-panel-header">
+              <span class="panel-code">SEC.03</span>
+              <h3>Cloud &amp; Cryptography</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-item" data-progress="94">
+                <div class="skill-info">
+                  <span>Kubernetes &amp; Envoy</span>
+                  <span class="skill-pct">94%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="90">
+                <div class="skill-info">
+                  <span>Zero-Trust &amp; HSM / KMS</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="86">
+                <div class="skill-info">
+                  <span>Terraform &amp; Bare-Metal</span>
+                  <span class="skill-pct">86%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+              <div class="skill-item" data-progress="85">
+                <div class="skill-info">
+                  <span>PyTorch Anomaly Models</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-marquee glass-card reveal-up">
+          <span class="marquee-label">STACK_INDEX //</span>
+          <div class="tech-tags">
+            <span>Rust</span>
+            <span>TypeScript</span>
+            <span>Go</span>
+            <span>C++20</span>
+            <span>WebGPU</span>
+            <span>GLSL</span>
+            <span>eBPF</span>
+            <span>Kubernetes</span>
+            <span>ClickHouse</span>
+            <span>Kafka</span>
+            <span>Envoy</span>
+            <span>Terraform</span>
+            <span>Zero-Knowledge</span>
+            <span>WebAssembly</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects & Portfolio Gallery Section -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header projects-header reveal-up">
+          <div>
+            <span class="section-tag">03 // PORTFOLIO GALLERY</span>
+            <h2 class="section-title">Featured <span class="text-gradient">Artifacts</span></h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems</button>
+            <button class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security</button>
+            <button class="filter-btn" data-filter="creative" role="tab" aria-selected="false">WebGPU / UI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal-up" data-category="systems">
+            <div class="project-preview preview-mesh">
+              <div class="preview-grid-lines"></div>
+              <div class="preview-orb"></div>
+              <span class="preview-badge">SYSTEMS // 2026</span>
+            </div>
+            <div class="project-body">
+              <h3>Obsidian Mesh</h3>
+              <p>Zero-trust eBPF service mesh routing 1.4M req/sec with sub-180μs p99 overhead across multi-cloud bare-metal clusters.</p>
+              <div class="project-tags">
+                <span>Rust</span><span>eBPF</span><span>Envoy</span>
+              </div>
+              <button class="project-inspect" data-project="obsidian-mesh">
+                <span>Inspect Architecture</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal-up" data-category="creative" style="--delay: 0.08s">
+            <div class="project-preview preview-crimson">
+              <div class="preview-wave"></div>
+              <div class="preview-ring"></div>
+              <span class="preview-badge">WEBGPU // 2025</span>
+            </div>
+            <div class="project-body">
+              <h3>Crimson Engine</h3>
+              <p>Real-time WebGPU telemetry visualizer rendering 2M+ live network packet vectors at a locked 120Hz frame budget.</p>
+              <div class="project-tags">
+                <span>WebGPU</span><span>GLSL</span><span>TypeScript</span>
+              </div>
+              <button class="project-inspect" data-project="crimson-engine">
+                <span>Inspect Architecture</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal-up" data-category="security" style="--delay: 0.16s">
+            <div class="project-preview preview-vault">
+              <div class="preview-hex"></div>
+              <span class="preview-badge">CRYPTO // 2025</span>
+            </div>
+            <div class="project-body">
+              <h3>Nocturne Vault</h3>
+              <p>Post-quantum threshold key orchestration platform backed by hardware security modules and verifiable audit logs.</p>
+              <div class="project-tags">
+                <span>Go</span><span>HSM</span><span>ML-KEM</span>
+              </div>
+              <button class="project-inspect" data-project="nocturne-vault">
+                <span>Inspect Architecture</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-card reveal-up" data-category="systems">
+            <div class="project-preview preview-vortex">
+              <div class="preview-bars">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <span class="preview-badge">LEDGER // 2024</span>
+            </div>
+            <div class="project-body">
+              <h3>Vortex Stream</h3>
+              <p>Deterministic C++20 event-sourcing ledger processing institutional order books with lock-free ring buffers.</p>
+              <div class="project-tags">
+                <span>C++20</span><span>Kafka</span><span>ClickHouse</span>
+              </div>
+              <button class="project-inspect" data-project="vortex-stream">
+                <span>Inspect Architecture</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card glass-card reveal-up" data-category="creative" style="--delay: 0.08s">
+            <div class="project-preview preview-bloodline">
+              <div class="preview-pulse"></div>
+              <span class="preview-badge">AUDIO-VISUAL // 2024</span>
+            </div>
+            <div class="project-body">
+              <h3>Bloodline Studio</h3>
+              <p>Browser-native generative modular synthesizer &amp; reactive shader canvas built for live electronic performances.</p>
+              <div class="project-tags">
+                <span>Three.js</span><span>WebAudio</span><span>WASM</span>
+              </div>
+              <button class="project-inspect" data-project="bloodline-studio">
+                <span>Inspect Architecture</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card glass-card reveal-up" data-category="security" style="--delay: 0.16s">
+            <div class="project-preview preview-aether">
+              <div class="preview-radar"></div>
+              <span class="preview-badge">SEC-AI // 2024</span>
+            </div>
+            <div class="project-body">
+              <h3>Aether Guard</h3>
+              <p>Autonomous runtime threat-hunting daemon combining kernel syscall telemetry with lightweight anomaly transformers.</p>
+              <div class="project-tags">
+                <span>Python</span><span>PyTorch</span><span>eBPF</span>
+              </div>
+              <button class="project-inspect" data-project="aether-guard">
+                <span>Inspect Architecture</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Achievements Timeline -->
+    <section id="timeline" class="timeline-section section">
+      <div class="container">
+        <div class="section-header projects-header reveal-up">
+          <div>
+            <span class="section-tag">04 // CHRONICLE</span>
+            <h2 class="section-title">Experience &amp; <span class="text-gradient">Distinctions</span></h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter timeline">
+            <button class="timeline-btn active" data-tfilter="all">All</button>
+            <button class="timeline-btn" data-tfilter="experience">Experience</button>
+            <button class="timeline-btn" data-tfilter="awards">Awards &amp; Certs</button>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal-up" data-type="experience">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2024 — PRESENT</span>
+                <span class="timeline-badge badge-exp">EXPERIENCE</span>
+              </div>
+              <h3>Principal Systems Architect — Vespera Labs</h3>
+              <p>Leading a 14-engineer core infrastructure group building sovereign zero-trust cloud meshes and GPU telemetry pipelines for European fintechs.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" data-type="awards">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2025</span>
+                <span class="timeline-badge badge-award">AWARD</span>
+              </div>
+              <h3>Black Hat Arsenal — Featured Speaker &amp; Tooling</h3>
+              <p>Presented <em>Obsidian Mesh</em> eBPF runtime isolation framework to 1,200+ security researchers in Las Vegas.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" data-type="experience">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2021 — 2024</span>
+                <span class="timeline-badge badge-exp">EXPERIENCE</span>
+              </div>
+              <h3>Lead Distributed Systems Engineer — Kestrel Quant</h3>
+              <p>Architected lock-free C++20 &amp; Rust market-data ingestion engines cutting tick-to-trade latency by 64% across Frankfurt &amp; London nodes.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" data-type="awards">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2024</span>
+                <span class="timeline-badge badge-award">CERTIFICATION</span>
+              </div>
+              <h3>CISSP &amp; Certified Kubernetes Security Specialist (CKS)</h3>
+              <p>Dual-certified in enterprise cryptographic governance, hardened cluster runtime security, and supply-chain attestation.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" data-type="awards">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2023</span>
+                <span class="timeline-badge badge-award">AWARD</span>
+              </div>
+              <h3>Red Dot Digital Design Distinction — Crimson Engine</h3>
+              <p>Recognized for pioneering dark-mode GPU data visualization ergonomics and real-time shader-driven observability UX.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-up" data-type="experience">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2018 — 2021</span>
+                <span class="timeline-badge badge-exp">EXPERIENCE</span>
+              </div>
+              <h3>Senior Security &amp; Platform Engineer — Aegis Core</h3>
+              <p>Designed automated hardware-key rotation pipelines and zero-downtime Kubernetes control planes for regulated banking workloads.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">05 // TRANSMISSION</span>
+          <h2 class="section-title">Initiate <span class="text-gradient">Contact</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card reveal-up">
+            <h3>Let's build something formidable.</h3>
+            <p>
+              Available for principal architecture engagements, security audits, and bespoke WebGPU/creative-tech commissions. Expect a direct response within 24 hours.
+            </p>
+
+            <div class="contact-details">
+              <a href="mailto:kaelen@voss-systems.io" class="contact-item">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                </span>
+                <div>
+                  <span class="c-label">DIRECT_MAIL</span>
+                  <span class="c-val">kaelen@voss-systems.io</span>
+                </div>
+              </a>
+
+              <a href="tel:+41445809214" class="contact-item">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <span class="c-label">ENCRYPTED_LINE</span>
+                  <span class="c-val">+41 44 580 92 14</span>
+                </div>
+              </a>
+
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <span class="c-label">BASE_COORDINATES</span>
+                  <span class="c-val">Zurich, Switzerland · UTC+1</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com/kaelenvoss-demo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+              <a href="https://linkedin.com/in/kaelenvoss-demo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+              <a href="https://x.com/kaelenvoss_demo" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">X / Twitter</a>
+              <a href="https://dribbble.com/kaelenvoss-demo" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">Dribbble</a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form glass-card reveal-up" style="--delay: 0.1s" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Elena Rostova" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="elena@company.io" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Engagement Type</label>
+              <select id="subject" name="subject">
+                <option value="Architecture Advisory">Systems Architecture &amp; Advisory</option>
+                <option value="Security Audit">Zero-Trust / Security Audit</option>
+                <option value="Creative Tech">WebGPU / Interactive Experience</option>
+                <option value="Other">Other Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Brief</label>
+              <textarea id="message" name="message" rows="5" placeholder="Outline your system goals, timeline, and constraints..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span>Transmit Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">KV</span>
+        <div>
+          <strong>Kaelen Voss</strong>
+          <p>Sovereign Systems &amp; Dark-Futuristic Interfaces</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-copy">
+        <span>&copy; 2026 Kaelen Voss. Fictional Portfolio Demo.</span>
+        <a href="#hero" class="back-top" aria-label="Back to top">↑ TOP</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <span class="section-tag" id="modal-tag">PROJECT // SPEC</span>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div class="modal-metrics" id="modal-metrics"></div>
+      <div class="project-tags" id="modal-tags"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
